@@ -6,7 +6,7 @@ I'm a Staff Software Engineer, with ever-evolving knowledge in cloud technologie
 
 # What I'm doing
 
-I'm building things for [Zendesk](https://www.zendesk.com), working with AWS, GCP, Kubernetes, and various CNCF-level projects.
+I'm building things for [Notion](https://www.notion.com), working on infrastructure security.
 
 # Where you can reach me
 
